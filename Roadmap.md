@@ -50,6 +50,7 @@ None at the moment.
 | Idea | What it would cover |
 |---|---|
 | Releases built on GitHub | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first, to see whether the image fits the machines' disk. |
+| DSI screens | Screens on the Raspberry Pi's own display connector (DSI), alongside today's HDMI screens: 67 of the 181 models in the player's screen list. Each needs its own display overlay at boot, so they come in once one can be tested on the hardware. |
 
 ### Could
 
