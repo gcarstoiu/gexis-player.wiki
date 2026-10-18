@@ -1,0 +1,62 @@
+# Roadmap
+
+What Gexis Player is working on, what comes next, and what is planned after
+that. Work is done in phases, one at a time. Each phase starts with a
+written decision (an ADR in [`docs/decisions`](https://github.com/gcarstoiu/gexis-player/tree/main/docs/decisions))
+before anything is built, and reaches users through a release on the Testing
+channel first, then Stable.
+
+Each phase has a number and an ID that never changes; the order of the
+phases under *Later* can still change.
+
+*Last updated: 18 October 2026.*
+
+## Now
+
+| Phase | ID | What it covers | Where it stands |
+|---|---|---|---|
+| 14 — First use in two parts | `ph-first-use` | Setup split in two. First, on the phone, only what the player needs to run: network, name, time, output and screen. Then, still on the phone once the player is on the home network, a few questions that make it yours: how you listen (your own music with Lyrion, Plex, or streaming only), what the screen shows while music plays, while it waits and at night. It ends with the downloads. The player's screen shows a QR code to it. A player restored from a backup skips the second part. | Built, being tested; not in a release yet |
+
+## Next
+
+| Phase | ID | What it will cover |
+|---|---|---|
+| 15 — MPD: real multichannel | `ph-mpd` | MPD on the player, alone or as a satellite of a central library, so 5.1 and 7.1 reach an AV receiver as true multichannel and DSD plays natively (as PCM over HDMI). It adds its answer to first use's *Where is your music?* |
+| 16 — Room correction with a USB microphone | `ph-room-correction` | The player measures the room through a USB measurement microphone at the listening position, and corrects what the room does to the sound, for everything it plays. |
+
+## Later
+
+In the order they are planned.
+
+| Phase | ID | What it will cover |
+|---|---|---|
+| 17 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby. |
+| 18 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
+| 19 — A sound bar on optical | `ph-optical` | A USB-to-optical adapter to a sound bar, with a maximum sample rate per output for bars that take only 44.1 or 48 kHz. |
+| 20 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
+| 21 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+
+## Ideas
+
+Ideas recorded but not yet a phase, sorted by how much they matter. An idea
+becomes a phase, with the next free number and its own ID, when it is chosen.
+
+### Must
+
+None at the moment.
+
+### Should
+
+None at the moment.
+
+### Could
+
+| Idea | What it would cover |
+|---|---|
+| Multichannel folded down on the Lyrion server | A fold-down of 5.1 and 7.1 to stereo on the Lyrion server, for players other than Gexis. Gexis players fold multichannel down themselves. |
+
+## Done
+
+Phases 0 to 13f are complete and in the releases; the
+[release notes](https://github.com/gcarstoiu/gexis-player/blob/main/CHANGELOG.md)
+say what each release brought.
