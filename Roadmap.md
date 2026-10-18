@@ -43,7 +43,12 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 
 ### Must
 
-None at the moment.
+| Idea | What it would cover |
+|---|---|
+| AirPlay 2 | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. |
+| Multiroom for every source | Spotify, AirPlay and Bluetooth playing in sync on several players, as Lyrion's own playback already does. |
+| Plugin catalogue | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. |
+| Documented public API | The player's routes and live state written up formally, for apps, home automation and control-surface builders. |
 
 ### Should
 
@@ -52,12 +57,22 @@ None at the moment.
 | Releases built on GitHub | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first, to see whether the image fits the machines' disk. |
 | DSI screens | Screens on the Raspberry Pi's own display connector (DSI), alongside today's HDMI screens: 67 of the 181 models in the player's screen list. Each needs its own display overlay at boot, so they come in once one can be tested on the hardware. |
 | Weather on the waiting screen | The weather beside the clock on the screen shown while nothing plays, as the idle screen already shows it. |
+| Control from the TV remote (HDMI-CEC) | Volume, play/pause and standby from the TV's own remote. |
+| A simple equaliser | Bass, treble and loudness, ahead of room correction. |
+| Internet radio without Lyrion | A radio directory for players that only stream. |
+| Languages | The interface translated, with translations contributed through Weblate. |
+| Physical controls | An IR remote, a volume knob and buttons on GPIO. |
 
 ### Could
 
 | Idea | What it would cover |
 |---|---|
 | Multichannel folded down on the Lyrion server | A fold-down of 5.1 and 7.1 to stereo on the Lyrion server, for players other than Gexis. Gexis players fold multichannel down themselves. |
+| Sleep timer and alarms for every source | Beyond Lyrion's own alarms. |
+| Voice control | Through Home Assistant's own voice, once the player is in Home Assistant. |
+| Roon | RoonBridge as a plugin; Roon Ready would need Roon's certification. |
+| CD playback and ripping | A USB CD drive played from, and ripped to the library. |
+| Library on NVMe or SATA | Faster, larger storage for the library. Drives in a USB enclosure work today as USB drives; a direct NVMe connection needs a Raspberry Pi 5. |
 
 ## Done
 
