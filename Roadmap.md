@@ -47,7 +47,9 @@ None at the moment.
 
 ### Should
 
-None at the moment.
+| Idea | What it would cover |
+|---|---|
+| Releases built on GitHub | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first, to see whether the image fits the machines' disk. |
 
 ### Could
 
