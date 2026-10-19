@@ -15,14 +15,14 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 14 — First use in two parts | `ph-first-use` | Setup split in two. First, on the phone, only what the player needs to run: network, name, time, output and screen. Then, still on the phone once the player is on the home network, a few questions that make it yours: how you listen (your own music with Lyrion, Plex, or streaming only), what the screen shows while music plays, while it waits and at night. It ends with the downloads. The player's screen shows a QR code to it. A player restored from a backup skips the second part. | In 1.1.0, on Testing |
+| 15 — MPD: real multichannel | `ph-mpd` | MPD on the player, alone or as a satellite of a central library, so 5.1 and 7.1 reach an AV receiver as true multichannel and DSD plays natively (as PCM over HDMI). It adds its answer to first use's *Where is your music?* | Started: its decision record first |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 15 — MPD: real multichannel | `ph-mpd` | MPD on the player, alone or as a satellite of a central library, so 5.1 and 7.1 reach an AV receiver as true multichannel and DSD plays natively (as PCM over HDMI). It adds its answer to first use's *Where is your music?* |
 | 16 — Room correction with a USB microphone | `ph-room-correction` | The player measures the room through a USB measurement microphone at the listening position, and corrects what the room does to the sound, for everything it plays. |
+| 17 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby. |
 
 ## Later
 
@@ -30,7 +30,6 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 17 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby. |
 | 18 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
 | 19 — A sound bar on optical | `ph-optical` | A USB-to-optical adapter to a sound bar, with a maximum sample rate per output for bars that take only 44.1 or 48 kHz. |
 | 20 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
@@ -76,6 +75,7 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 
 ## Done
 
-Phases 0 to 13f are complete and in the releases; the
+Phases 0 to 14 are complete and in the releases - the last, 14, first use
+in two parts, in 1.1.0 and 1.1.1; the
 [release notes](https://github.com/gcarstoiu/gexis-player/blob/main/CHANGELOG.md)
 say what each release brought.
