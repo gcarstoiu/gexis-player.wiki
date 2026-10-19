@@ -15,7 +15,7 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 15 — MPD: real multichannel | `ph-mpd` | MPD on the player, alone or as a satellite of a central library, so 5.1 and 7.1 reach an AV receiver as true multichannel and DSD plays natively (as PCM over HDMI). It adds its answer to first use's *Where is your music?* | Started: its decision record first |
+| 15 — A documented public API | `ph-api` | The player's routes and live state written up formally, for apps, home automation and control-surface builders: browsable on GitHub, and on the player itself, where every route can be tried. | Started: its decision record is accepted |
 
 ## Next
 
@@ -47,7 +47,6 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 | AirPlay 2 | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. |
 | Multiroom for every source | Spotify, AirPlay and Bluetooth playing in sync on several players, as Lyrion's own playback already does. |
 | Plugin catalogue | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. |
-| Documented public API | The player's routes and live state written up formally, for apps, home automation and control-surface builders. |
 
 ### Should
 
@@ -66,6 +65,7 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 
 | Idea | What it would cover |
 |---|---|
+| Multichannel to an AV receiver (MPD) | True 5.1 and 7.1 to a receiver through MPD. Planned as a phase, then parked: multichannel music files are a niche, and the measurements found real costs, among them a risk for multiroom. |
 | Multichannel folded down on the Lyrion server | A fold-down of 5.1 and 7.1 to stereo on the Lyrion server, for players other than Gexis. Gexis players fold multichannel down themselves. |
 | Sleep timer and alarms for every source | Beyond Lyrion's own alarms. |
 | Voice control | Through Home Assistant's own voice, once the player is in Home Assistant. |
