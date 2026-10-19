@@ -15,7 +15,7 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 14 — First use in two parts | `ph-first-use` | Setup split in two. First, on the phone, only what the player needs to run: network, name, time, output and screen. Then, still on the phone once the player is on the home network, a few questions that make it yours: how you listen (your own music with Lyrion, Plex, or streaming only), what the screen shows while music plays, while it waits and at night. It ends with the downloads. The player's screen shows a QR code to it. A player restored from a backup skips the second part. | Built, being tested; not in a release yet |
+| 14 — First use in two parts | `ph-first-use` | Setup split in two. First, on the phone, only what the player needs to run: network, name, time, output and screen. Then, still on the phone once the player is on the home network, a few questions that make it yours: how you listen (your own music with Lyrion, Plex, or streaming only), what the screen shows while music plays, while it waits and at night. It ends with the downloads. The player's screen shows a QR code to it. A player restored from a backup skips the second part. | In 1.1.0, on Testing |
 
 ## Next
 
