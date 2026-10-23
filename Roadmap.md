@@ -9,13 +9,13 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 22 October 2026.*
+*Last updated: 23 October 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 17 — DSI screens | `ph-dsi` | Screens on the Raspberry Pi's own display connector (DSI), alongside today's HDMI screens, leaving both HDMI ports free for a receiver or a TV. | Waiting for the screen to test with |
+| 17 — DSI screens | `ph-dsi` | Screens on the Raspberry Pi's own display connector (DSI), alongside today's HDMI screens, leaving both HDMI ports free for a receiver or a TV. | In progress |
 
 ## Next
 
