@@ -16,13 +16,14 @@ phases under *Later* can still change.
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 17 — DSI screens | `ph-dsi` | Screens on the Raspberry Pi's own display connector (DSI), alongside today's HDMI screens, leaving both HDMI ports free for a receiver or a TV. | In progress |
+| 19 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby, built on the documented API. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 19 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby, built on the documented API. |
 | 20 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 21 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 
 ## Later
 
@@ -30,7 +31,6 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 21 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 | 22 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
 | 23 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
 | 24 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
