@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 24 October 2026.*
+*Last updated: 25 October 2026.*
 
 ## Now
 
@@ -21,8 +21,8 @@ phases under *Later* can still change.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 20 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
-| 21 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
+| 20 — A simple equaliser | `ph-equaliser` | An equaliser with a few presets and a manual setup, for everything the player plays: the filter stage that room correction then builds on. |
+| 21 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
 
 ## Later
 
@@ -30,9 +30,10 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 22 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
-| 23 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
-| 24 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 22 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
+| 23 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
+| 24 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
+| 25 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
 ## Ideas
 
@@ -54,7 +55,6 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 | Releases built on GitHub | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first, to see whether the image fits the machines' disk. |
 | Weather on the waiting screen | The weather beside the clock on the screen shown while nothing plays, as the idle screen already shows it. |
 | Control from the TV remote (HDMI-CEC) | Volume, play/pause and standby from the TV's own remote. |
-| A simple equaliser | Bass, treble and loudness, ahead of room correction. |
 | Internet radio without Lyrion | A radio directory for players that only stream. |
 | Languages | The interface translated, with translations contributed through Weblate. |
 | Physical controls | An IR remote, a volume knob and buttons on GPIO. |
@@ -73,7 +73,8 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 
 ## Done
 
-Phases 0 to 16 and 18 are complete and in the releases - the last, 18, a
+Phases 0 to 18 are complete and in the releases - the last, 17, screens on
+the Raspberry Pi's own display connector (DSI), in 1.5.0 (on Testing); 18, a
 Home Assistant dashboard on the player's screen, in 1.4.0; 16, a sound
 system on optical through a USB adapter, in 1.3.0; 15, the documented public
 API, in 1.2.0, with its description
