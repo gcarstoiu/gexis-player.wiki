@@ -15,7 +15,7 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 19 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby, built on the documented API. | In progress |
+| 19 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby; quick actions, a D-pad for the player's screen and a dashboard card of its own. Built on the documented API. | In progress |
 
 ## Next
 
@@ -74,7 +74,7 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 ## Done
 
 Phases 0 to 18 are complete and in the releases - the last, 17, screens on
-the Raspberry Pi's own display connector (DSI), in 1.5.0 (on Testing); 18, a
+the Raspberry Pi's own display connector (DSI), in 1.5.0; 18, a
 Home Assistant dashboard on the player's screen, in 1.4.0; 16, a sound
 system on optical through a USB adapter, in 1.3.0; 15, the documented public
 API, in 1.2.0, with its description
