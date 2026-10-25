@@ -15,7 +15,6 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 17 — DSI screens | `ph-dsi` | Screens on the Raspberry Pi's own display connector (DSI), alongside today's HDMI screens, leaving both HDMI ports free for a receiver or a TV. | In progress |
 | 19 — The player in Home Assistant | `ph-home-assistant` | The player inside an existing Home Assistant as a media player: what plays, artwork, volume, transport, source and screen standby, built on the documented API. | In progress |
 
 ## Next
