@@ -16,13 +16,14 @@ phases under *Later* can still change.
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 20 — A simple equaliser | `ph-equaliser` | An equaliser with a few presets and a manual setup, for everything the player plays: the filter stage that room correction then builds on. | In progress |
+| 21 — The phone's quick actions and touchpad, redesigned | `ph-phone-controls` | A new design for the phone page's quick actions and its touchpad, the area that drives the player's screen from the phone. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 21 — The phone's quick actions and touchpad, redesigned | `ph-phone-controls` | A new design for the phone page's quick actions and its touchpad, the area that drives the player's screen from the phone. |
 | 22 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 23 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 
 ## Later
 
@@ -30,7 +31,6 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 23 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 | 24 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. |
 | 25 — Multiroom for every source | `ph-multiroom` | Spotify, AirPlay and Bluetooth playing in sync on several players, as Lyrion's own playback already does. |
 | 26 — Plugin catalogue | `ph-plugin-catalogue` | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. |
