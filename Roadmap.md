@@ -9,14 +9,11 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 26 October 2026.*
+*Last updated: 27 October 2026.*
 
 ## Now
 
-| Phase | ID | What it covers | Where it stands |
-|---|---|---|---|
-| 20 — A simple equaliser | `ph-equaliser` | An equaliser with a few presets and a manual setup, for everything the player plays: the filter stage that room correction then builds on. | In progress |
-| 21 — The phone's quick actions and touchpad, redesigned | `ph-phone-controls` | A new design for the phone page's quick actions and its touchpad, the area that drives the player's screen from the phone. | In progress |
+No phase is in progress: Phase 22 starts, with its ADR, when it is picked up.
 
 ## Next
 
@@ -56,7 +53,8 @@ None at the moment: the last ones became Phases 24 to 26.
 | Weather on the waiting screen | The weather beside the clock on the screen shown while nothing plays, as the idle screen already shows it. |
 | Control from the TV remote (HDMI-CEC) | Volume, play/pause and standby from the TV's own remote. |
 | Languages | The interface translated, with translations contributed through Weblate. |
-| Physical controls | An IR remote, a volume knob and buttons on GPIO. |
+| Physical controls | An infrared receiver on GPIO for any IR remote, a Logitech Harmony Hub included; a volume knob and buttons on GPIO. |
+| Bluetooth remotes and keyboards | A Bluetooth remote or keyboard paired with the player drives its screen as a USB keyboard does, with play/pause and volume keys; a Logitech Harmony Hub can pair as one. |
 
 ### Could
 
@@ -72,9 +70,10 @@ None at the moment: the last ones became Phases 24 to 26.
 
 ## Done
 
-Phases 0 to 19 are complete and in the releases - the last, 19, the player
-inside Home Assistant, with a D-pad for its screen and a dashboard card, in
-1.6.0; 17, screens on
+Phases 0 to 21 are complete and in the releases - the last two, 20, a
+simple equaliser, and 21, the phone as a remote with a trackpad or a D-pad
+for the screen, in 1.7.0; 19, the player inside Home Assistant, with a D-pad
+for its screen and a dashboard card, in 1.6.0; 17, screens on
 the Raspberry Pi's own display connector (DSI), in 1.5.0; 18, a
 Home Assistant dashboard on the player's screen, in 1.4.0; 16, a sound
 system on optical through a USB adapter, in 1.3.0; 15, the documented public
