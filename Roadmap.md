@@ -13,14 +13,16 @@ phases under *Later* can still change.
 
 ## Now
 
-No phase is in progress: Phase 22 starts, with its ADR, when it is picked up.
+| Phase | ID | What it covers | Where it stands |
+|---|---|---|---|
+| 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 22 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
-| 23 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
+| 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. |
+| 24 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
 
 ## Later
 
@@ -28,8 +30,7 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 24 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. |
-| 25 — Multiroom for every source | `ph-multiroom` | Spotify, AirPlay and Bluetooth playing in sync on several players, as Lyrion's own playback already does. |
+| 25 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 | 26 — Plugin catalogue | `ph-plugin-catalogue` | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. |
 | 27 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
 | 28 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
@@ -43,7 +44,7 @@ becomes a phase, with the next free number and its own ID, when it is chosen.
 
 ### Must
 
-None at the moment: the last ones became Phases 24 to 26.
+None at the moment: the last ones became Phases 22, 23 and 26.
 
 ### Should
 
