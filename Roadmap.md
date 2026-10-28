@@ -9,20 +9,21 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 27 October 2026.*
+*Last updated: 28 October 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | In progress |
+| 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Testing (1.8.0) |
+| 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. |
 | 24 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 25 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 
 ## Later
 
@@ -30,7 +31,6 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 25 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 | 26 — Plugin catalogue | `ph-plugin-catalogue` | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. |
 | 27 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
 | 28 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
