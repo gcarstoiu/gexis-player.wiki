@@ -17,7 +17,7 @@ phases under *Later* can still change.
 |---|---|---|---|
 | 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Testing |
 | 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Testing (1.9.0), limited testing |
-| 24 — Plugin catalogue | `ph-plugin-catalogue` | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. | In progress |
+| 24 — Plugin catalogue | `ph-plugin-catalogue` | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. One store for every plugin, and plugins that may ask for more, with control from the TV remote (HDMI-CEC) the first. | In progress |
 
 ## Next
 
@@ -52,7 +52,6 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 |---|---|
 | Releases built on GitHub | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first, to see whether the image fits the machines' disk. |
 | Weather on the waiting screen | The weather beside the clock on the screen shown while nothing plays, as the idle screen already shows it. |
-| Control from the TV remote (HDMI-CEC) | Volume, play/pause and standby from the TV's own remote. |
 | Languages | The interface translated, with translations contributed through Weblate. |
 | Physical controls | An infrared receiver on GPIO for any IR remote, a Logitech Harmony Hub included; a volume knob and buttons on GPIO. |
 | Bluetooth remotes and keyboards | A Bluetooth remote or keyboard paired with the player drives its screen as a USB keyboard does, with play/pause and volume keys; a Logitech Harmony Hub can pair as one. |
