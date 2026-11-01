@@ -18,12 +18,12 @@ phases under *Later* can still change.
 | 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Stable (1.10.0) |
 | 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
 | 25 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. | In progress |
+| 26 — Roon | `ph-roon` | Roon playing to the player as a Roon device, through the player's own output. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 26 — Roon | `ph-roon` | Roon playing to the player. |
 | 27 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
 
 ## Later
