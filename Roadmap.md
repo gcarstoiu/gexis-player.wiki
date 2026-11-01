@@ -9,15 +9,14 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 29 October 2026.*
+*Last updated: 1 November 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Testing |
-| 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Testing (1.9.0), limited testing |
-| 24 — Plugin catalogue | `ph-plugin-catalogue` | An index on GitHub that the player lists, so a developer's plugin reaches users without waiting for a release. One store for every plugin, and plugins that may ask for more, with control from the TV remote (HDMI-CEC) the first. | In progress |
+| 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Stable (1.10.0) |
+| 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
 
 ## Next
 
@@ -70,9 +69,12 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 
 ## Done
 
-Phases 0 to 21 are complete and in the releases - the last two, 20, a
-simple equaliser, and 21, the phone as a remote with a trackpad or a D-pad
-for the screen, in 1.7.0; 19, the player inside Home Assistant, with a D-pad
+Phases 0 to 21 and 24 are complete and in the releases - the last, 24,
+the [plugin catalogue](https://github.com/gcarstoiu/gexis-plugins): one
+store for the player's own plugins and other authors', with the TV's own
+remote over HDMI-CEC the first listed, in 1.10.0; 20, a simple equaliser,
+and 21, the phone as a remote with a trackpad or a D-pad for the screen, in
+1.7.0; 19, the player inside Home Assistant, with a D-pad
 for its screen and a dashboard card, in 1.6.0; 17, screens on
 the Raspberry Pi's own display connector (DSI), in 1.5.0; 18, a
 Home Assistant dashboard on the player's screen, in 1.4.0; 16, a sound
