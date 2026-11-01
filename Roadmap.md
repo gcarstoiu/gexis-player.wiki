@@ -17,13 +17,14 @@ phases under *Later* can still change.
 |---|---|---|---|
 | 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Stable (1.10.0) |
 | 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
+| 25 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 25 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. |
-| 26 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 26 — Roon | `ph-roon` | Roon playing to the player. |
+| 27 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
 
 ## Later
 
@@ -31,10 +32,10 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 27 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
-| 28 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
-| 29 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
-| 30 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 28 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
+| 29 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
+| 30 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
+| 31 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
 ## Ideas
 
@@ -63,7 +64,6 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | Multichannel folded down on the Lyrion server | A fold-down of 5.1 and 7.1 to stereo on the Lyrion server, for players other than Gexis. Gexis players fold multichannel down themselves. |
 | Sleep timer and alarms for every source | Beyond Lyrion's own alarms. |
 | Voice control | Through Home Assistant's own voice, now that the player is in Home Assistant. |
-| Roon | RoonBridge as a plugin; Roon Ready would need Roon's certification. |
 | CD playback and ripping | A USB CD drive played from, and ripped to the library. |
 | Library on NVMe or SATA | Faster, larger storage for the library. Drives in a USB enclosure work today as USB drives; a direct NVMe connection needs a Raspberry Pi 5. |
 
