@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 1 November 2026.*
+*Last updated: 2 November 2026.*
 
 ## Now
 
@@ -17,8 +17,6 @@ phases under *Later* can still change.
 |---|---|---|---|
 | 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Stable (1.10.0) |
 | 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
-| 25 — Themes | `ph-themes` | Other looks for the panel and the phone, beyond today's single set of colours. | In progress |
-| 26 — Roon | `ph-roon` | Roon playing to the player as a Roon device, through the player's own output. | In progress |
 
 ## Next
 
@@ -69,8 +67,11 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 
 ## Done
 
-Phases 0 to 21 and 24 are complete and in the releases - the last, 24,
-the [plugin catalogue](https://github.com/gcarstoiu/gexis-plugins): one
+Phases 0 to 21 and 24 to 26 are complete and in the releases - the last,
+26, Roon, with the player as a Roon device and Roon's Now Playing on its
+screen, in 1.12.0; 25, themes, six looks for the screen and the phone, in
+1.11.0; 24, the
+[plugin catalogue](https://github.com/gcarstoiu/gexis-plugins): one
 store for the player's own plugins and other authors', with the TV's own
 remote over HDMI-CEC the first listed, in 1.10.0; 20, a simple equaliser,
 and 21, the phone as a remote with a trackpad or a D-pad for the screen, in
