@@ -22,7 +22,8 @@ phases under *Later* can still change.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 27 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 27 — Releases built on GitHub | `ph-github-builds` | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first. |
+| 28 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
 
 ## Later
 
@@ -30,10 +31,10 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 28 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
-| 29 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
-| 30 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
-| 31 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 29 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
+| 30 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
+| 31 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
+| 32 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
 ## Ideas
 
@@ -48,7 +49,6 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 
 | Idea | What it would cover |
 |---|---|
-| Releases built on GitHub | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first, to see whether the image fits the machines' disk. |
 | Weather on the waiting screen | The weather beside the clock on the screen shown while nothing plays, as the idle screen already shows it. |
 | Languages | The interface translated, with translations contributed through Weblate. |
 | Physical controls | An infrared receiver on GPIO for any IR remote, a Logitech Harmony Hub included; a volume knob and buttons on GPIO. |
