@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 2 November 2026.*
+*Last updated: 3 November 2026.*
 
 ## Now
 
@@ -17,13 +17,15 @@ phases under *Later* can still change.
 |---|---|---|---|
 | 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Stable (1.10.0) |
 | 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
+| 27 — Releases built on GitHub | `ph-github-builds` | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. | On Testing (1.12.1) |
+| 28 — Plexamp and Beszel as catalogue plugins | `ph-catalogue-plugins` | Plexamp, and Beszel's agent and hub, installed from the plugin catalogue and updated on their own, instead of shipping with every release. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 27 — Releases built on GitHub | `ph-github-builds` | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. A trial build comes first. |
-| 28 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 29 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - mostly by cutting the peaks rooms make below about 200-300 Hz - for everything it plays. |
+| 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 
 ## Later
 
@@ -31,10 +33,9 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 29 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
-| 30 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
-| 31 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
-| 32 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 31 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
+| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
+| 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
 ## Ideas
 
