@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 3 November 2026.*
+*Last updated: 7 November 2026.*
 
 ## Now
 
@@ -20,13 +20,14 @@ phases under *Later* can still change.
 | 27 — Releases built on GitHub | `ph-github-builds` | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. | On Stable (1.13.0) |
 | 28 — Plexamp and Beszel as catalogue plugins | `ph-catalogue-plugins` | Plexamp, and Beszel's agent and hub, installed from the plugin catalogue and updated on their own, instead of shipping with every release. | On Stable (1.13.0) |
 | 29 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - by cutting the peaks rooms make below about 250 Hz - for everything it plays. | On Testing (1.14.0) |
+| 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass, from the same measurement at the listening seat: a gentle correction of the level that keeps the speaker's own character. | Research |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass: more positions across the listening area, a target curve and gentle correction; later, the time-domain part that commercial room correction adds. |
 | 31 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
+| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
 
 ## Later
 
@@ -34,8 +35,8 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
 | 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 34 — Room correction in time | `ph-room-correction-time` | The timing part that commercial room correction adds beyond the level. Research first: it may not be built, as listening tests have not shown that it sounds better. |
 
 ## Ideas
 
