@@ -19,9 +19,9 @@ phases under *Later* can still change.
 | 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
 | 27 — Releases built on GitHub | `ph-github-builds` | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. | On Stable (1.13.0) |
 | 28 — Plexamp and Beszel as catalogue plugins | `ph-catalogue-plugins` | Plexamp, and Beszel's agent and hub, installed from the plugin catalogue and updated on their own, instead of shipping with every release. | On Stable (1.13.0) |
-| 29 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - by cutting the peaks rooms make below about 250 Hz - for everything it plays. | On Testing (1.14.0) |
-| 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass, from the same measurement at the listening seat: a gentle correction of the level that keeps the speaker's own character. | On Testing (1.16.0) |
-| 35 — A page from Home Assistant on the screen | `ph-ha-page` | Home Assistant can put a page of its own on the player's screen for a while - live cameras when the doorbell rings - over whatever is shown, and the player goes back to it afterwards. Off until the owner switches it on. | On Testing (1.15.0) |
+| 29 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - by cutting the peaks rooms make below about 250 Hz - for everything it plays. | On Stable (1.16.1) |
+| 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass, from the same measurement at the listening seat: a gentle correction of the level that keeps the speaker's own character. | On Stable (1.16.1) |
+| 35 — A page from Home Assistant on the screen | `ph-ha-page` | Home Assistant can put a page of its own on the player's screen for a while - live cameras when the doorbell rings - over whatever is shown, and the player goes back to it afterwards. Off until the owner switches it on. | On Stable (1.16.1) |
 
 ## Next
 
