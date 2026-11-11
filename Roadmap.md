@@ -56,6 +56,7 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | Languages | The interface translated, with translations contributed through Weblate. |
 | Physical controls | An infrared receiver on GPIO for any IR remote, a Logitech Harmony Hub included; a volume knob and buttons on GPIO. |
 | Bluetooth remotes and keyboards | A Bluetooth remote or keyboard paired with the player drives its screen as a USB keyboard does, with play/pause and volume keys; a Logitech Harmony Hub can pair as one. |
+| Dolby Atmos to a receiver or sound bar | Atmos music sent unchanged over HDMI to an AV receiver or sound bar that decodes it, directly or through the TV. |
 
 ### Could
 
