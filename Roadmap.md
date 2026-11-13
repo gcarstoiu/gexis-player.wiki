@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 8 November 2026.*
+*Last updated: 13 November 2026.*
 
 ## Now
 
@@ -38,6 +38,7 @@ In the order they are planned.
 |---|---|---|
 | 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 | 34 — Room correction in time | `ph-room-correction-time` | The timing part that commercial room correction adds beyond the level. Research first: it may not be built, as listening tests have not shown that it sounds better. |
+| 36 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
 
 ## Ideas
 
