@@ -21,14 +21,15 @@ phases under *Later* can still change.
 | 28 — Plexamp and Beszel as catalogue plugins | `ph-catalogue-plugins` | Plexamp, and Beszel's agent and hub, installed from the plugin catalogue and updated on their own, instead of shipping with every release. | On Stable (1.13.0) |
 | 29 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - by cutting the peaks rooms make below about 250 Hz - for everything it plays. | On Stable (1.16.1) |
 | 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass, from the same measurement at the listening seat: a gentle correction of the level that keeps the speaker's own character. | On Stable (1.16.1) |
+| 31 — Internet radio without Lyrion | `ph-radio` | The player's own radio, with or without a Lyrion server: stations from the radio-browser.info directory, found by country, genre, language or name, the player's own favourites, on the screen, the phone and in Home Assistant. | In progress |
 | 35 — A page from Home Assistant on the screen | `ph-ha-page` | Home Assistant can put a page of its own on the player's screen for a while - live cameras when the doorbell rings - over whatever is shown, and the player goes back to it afterwards. Off until the owner switches it on. | On Stable (1.16.1) |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 31 — Internet radio without Lyrion | `ph-radio` | A radio directory for players that only stream. |
 | 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
+| 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
 ## Later
 
@@ -36,7 +37,6 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 | 34 — Room correction in time | `ph-room-correction-time` | The timing part that commercial room correction adds beyond the level. Research first: it may not be built, as listening tests have not shown that it sounds better. |
 | 36 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
 
