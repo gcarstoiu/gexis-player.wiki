@@ -13,15 +13,16 @@ phases under *Later* can still change.
 
 ## Now
 
-Nothing at the moment: every phase in progress until 16 November is done
-and on Stable. The next to start comes from *Next*.
+| Phase | ID | What it covers | Where it stands |
+|---|---|---|---|
+| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. |
 | 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 34 — Room correction in time | `ph-room-correction-time` | The timing part that commercial room correction adds beyond the level. Research first: it may not be built, as listening tests have not shown that it sounds better. |
 
 ## Later
 
@@ -29,7 +30,6 @@ In the order they are planned.
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 34 — Room correction in time | `ph-room-correction-time` | The timing part that commercial room correction adds beyond the level. Research first: it may not be built, as listening tests have not shown that it sounds better. |
 | 36 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
 
 ## Ideas
