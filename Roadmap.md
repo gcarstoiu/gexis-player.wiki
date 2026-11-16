@@ -9,20 +9,12 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 13 November 2026.*
+*Last updated: 16 November 2026.*
 
 ## Now
 
-| Phase | ID | What it covers | Where it stands |
-|---|---|---|---|
-| 22 — Multiroom for every source | `ph-multiroom` | Every source - Spotify, Bluetooth, Plexamp and other plugins - playing in sync on several players, with Lyrion's own sync kept for Lyrion. | On Stable (1.10.0) |
-| 23 — AirPlay 2 | `ph-airplay` | Play from any iPhone, iPad or Mac, as a plugin like Plexamp. | On Stable (1.10.0), limited testing |
-| 27 — Releases built on GitHub | `ph-github-builds` | The packages and the image built on GitHub's ARM machines from the release tag, instead of on a local build machine: every image made from a clean machine, with its build log kept beside the release. Signing stays local; the release signing key never leaves the maintainer's machine. | On Stable (1.13.0) |
-| 28 — Plexamp and Beszel as catalogue plugins | `ph-catalogue-plugins` | Plexamp, and Beszel's agent and hub, installed from the plugin catalogue and updated on their own, instead of shipping with every release. | On Stable (1.13.0) |
-| 29 — Room correction for the bass | `ph-room-correction` | The player measures the room's bass through a USB measurement microphone at several positions around the listening seat, and corrects it - by cutting the peaks rooms make below about 250 Hz - for everything it plays. | On Stable (1.16.1) |
-| 30 — Room correction for the full range | `ph-room-correction-full` | Above the bass, from the same measurement at the listening seat: a gentle correction of the level that keeps the speaker's own character. | On Stable (1.16.1) |
-| 31 — Internet radio without Lyrion | `ph-radio` | The player's own radio, with or without a Lyrion server: stations from the radio-browser.info directory, found by country, genre, language or name, the player's own favourites, on the screen, the phone and in Home Assistant. | On Testing (1.17.0) |
-| 35 — A page from Home Assistant on the screen | `ph-ha-page` | Home Assistant can put a page of its own on the player's screen for a while - live cameras when the doorbell rings - over whatever is shown, and the player goes back to it afterwards. Off until the owner switches it on. | On Stable (1.16.1) |
+Nothing at the moment: every phase in progress until 16 November is done
+and on Stable. The next to start comes from *Next*.
 
 ## Next
 
@@ -72,10 +64,15 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 
 ## Done
 
-Phases 0 to 21 and 24 to 26 are complete and in the releases - the last,
-26, Roon, with the player as a Roon device and Roon's Now Playing on its
-screen, in 1.12.0; 25, themes, six looks for the screen and the phone, in
-1.11.0; 24, the
+Phases 0 to 31 and 35 are complete and in the releases - the last, 31,
+internet radio with or without a Lyrion server, in 1.17.0; 29 and 30, room
+correction for the bass and for the full range (the full range in limited
+testing), and 35, a page from Home Assistant on the screen, in 1.16.1; 27,
+releases built on GitHub, and 28, Plexamp and Beszel from the plugin
+catalogue, in 1.13.0; 26, Roon, with the player as a Roon device and Roon's
+Now Playing on its screen, in 1.12.0; 25, themes, six looks for the screen
+and the phone, in 1.11.0; 22, multiroom for every source, 23, AirPlay 2 (in
+limited testing), and 24, the
 [plugin catalogue](https://github.com/gcarstoiu/gexis-plugins): one
 store for the player's own plugins and other authors', with the TV's own
 remote over HDMI-CEC the first listed, in 1.10.0; 20, a simple equaliser,
