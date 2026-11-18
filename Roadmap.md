@@ -9,13 +9,13 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 16 November 2026.*
+*Last updated: 18 November 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. | In progress |
+| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. | On Testing (1.18.0) |
 
 ## Next
 
