@@ -9,13 +9,14 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 18 November 2026.*
+*Last updated: 20 November 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. | On Testing (1.18.0) |
+| 37 — Room measurement reworked | `ph-room-measurement` | Room correction's measurement improved: a short check of the speakers' wiring, distance and level before measuring; five microphone positions around the seat instead of three; each speaker's timing kept, so the player works out the two speakers together itself. | In progress |
 
 ## Next
 
