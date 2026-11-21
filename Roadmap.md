@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 20 November 2026.*
+*Last updated: 21 November 2026.*
 
 ## Now
 
@@ -23,7 +23,11 @@ phases under *Later* can still change.
 | Phase | ID | What it will cover |
 |---|---|---|
 | 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
-| 34 — Room correction in time | `ph-room-correction-time` | The timing part that commercial room correction adds beyond the level. Research first: it may not be built, as listening tests have not shown that it sounds better. |
+
+Phase 34, room correction in time (`ph-room-correction-time`), was closed on
+21 November 2026 without being built: the research found no listening test
+showing that it sounds better than the level correction the player already
+makes ([Finding 155](https://github.com/gcarstoiu/gexis-player/blob/docs/docs/findings/155-room-correction-in-time-what-research-shows.md)).
 
 ## Later
 
