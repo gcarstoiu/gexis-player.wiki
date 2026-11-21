@@ -15,7 +15,6 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 32 — The library answers for itself | `ph-library` | Artist and album information from the Plex server's own metadata first, internet sources as the fallback. | On Testing (1.18.0) |
 | 37 — Room measurement reworked | `ph-room-measurement` | Room correction's measurement improved: a short check of the speakers' wiring, distance and level before measuring; five microphone positions around the seat instead of three; each speaker's timing kept, so the player works out the two speakers together itself. | In progress |
 
 ## Next
@@ -24,11 +23,6 @@ phases under *Later* can still change.
 |---|---|---|
 | 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
-Phase 34, room correction in time (`ph-room-correction-time`), was closed on
-21 November 2026 without being built: the research found no listening test
-showing that it sounds better than the level correction the player already
-makes ([Finding 155](https://github.com/gcarstoiu/gexis-player/blob/docs/docs/findings/155-room-correction-in-time-what-research-shows.md)).
-
 ## Later
 
 In the order they are planned.
@@ -36,6 +30,17 @@ In the order they are planned.
 | Phase | ID | What it will cover |
 |---|---|---|
 | 36 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
+
+## Recently closed
+
+- **32 — The library answers for itself** (`ph-library`), closed on
+  21 November 2026 with 1.18.1 on Stable: artist and album information,
+  covers and lyrics from the Plex server's own metadata first, internet
+  sources as the fallback.
+- **34 — Room correction in time** (`ph-room-correction-time`), closed on
+  21 November 2026 without being built: the research found no listening
+  test showing that it sounds better than the level correction the player
+  already makes ([Finding 155](https://github.com/gcarstoiu/gexis-player/blob/docs/docs/findings/155-room-correction-in-time-what-research-shows.md)).
 
 ## Ideas
 
