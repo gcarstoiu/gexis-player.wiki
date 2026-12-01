@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 21 November 2026.*
+*Last updated: 1 December 2026.*
 
 ## Now
 
@@ -60,6 +60,7 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | Physical controls | An infrared receiver on GPIO for any IR remote, a Logitech Harmony Hub included; a volume knob and buttons on GPIO. |
 | Bluetooth remotes and keyboards | A Bluetooth remote or keyboard paired with the player drives its screen as a USB keyboard does, with play/pause and volume keys; a Logitech Harmony Hub can pair as one. |
 | Dolby Atmos to a receiver or sound bar | Atmos music sent unchanged over HDMI to an AV receiver or sound bar that decodes it, directly or through the TV. |
+| Room correction's level checked with a sound level meter | The level a room measurement reads at the seat, checked against a calibrated sound level meter. Until then, the levels it shows in dB are approximate. |
 
 ### Could
 
