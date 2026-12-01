@@ -15,7 +15,8 @@ phases under *Later* can still change.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 37 — Room measurement reworked | `ph-room-measurement` | Room correction's measurement improved: a short check of the speakers' wiring, distance and level before measuring; five microphone positions around the seat instead of three; each speaker's timing kept, so the player works out the two speakers together itself. | In progress |
+| 38 — Spotify's own receiver | `ph-soloist` | Spotify has started refusing some accounts on independent Spotify Connect receivers, the one Gexis uses among them; this comes from Spotify and Gexis cannot change it. Spotify's own receiver, Soloist, checked on a Raspberry Pi 4 as a second way in: whether it plays those accounts and whether its sound reaches the DAC unchanged, before anything is built. | In progress |
+| 37 — Room measurement reworked | `ph-room-measurement` | Room correction's measurement improved: a short check of the speakers' wiring, distance and level before measuring; five microphone positions around the seat instead of three; each speaker's timing kept, so the player works out the two speakers together itself. | Paused for 38 |
 
 ## Next
 
