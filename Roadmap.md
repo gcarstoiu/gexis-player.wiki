@@ -9,7 +9,7 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 2 December 2026.*
+*Last updated: 3 December 2026.*
 
 ## Now
 
@@ -62,6 +62,14 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | Bluetooth remotes and keyboards | A Bluetooth remote or keyboard paired with the player drives its screen as a USB keyboard does, with play/pause and volume keys; a Logitech Harmony Hub can pair as one. |
 | Dolby Atmos to a receiver or sound bar | Atmos music sent unchanged over HDMI to an AV receiver or sound bar that decodes it, directly or through the TV. |
 | Room correction's level checked with a sound level meter | The level a room measurement reads at the seat, checked against a calibrated sound level meter. Until then, the levels it shows in dB are approximate. |
+| Album shuffle and music that keeps going | For Lyrion: the shuffle button also shuffles whole albums, each played in order; and a switch that lets Lyrion carry on with similar music when the queue ends. |
+| Balance | Left-right balance between the speakers. |
+| The amplifier on and off with the music | An AV receiver or TV switched on over HDMI-CEC when music starts and to standby after a while of silence; a 12 V trigger or relay on GPIO for other amplifiers. Both as plugins. |
+| Credits for each track | The composer, conductor and orchestra or band of each track, from the music files' own tags. |
+| An input as a source | A turntable, CD player or TV played through the player, from a sound card or USB interface with an analogue or digital input, and sent to a group. |
+| Play next | *Play next* beside *Play* and *Add to queue* in the library's own views, as Lyrion's own menus already offer it. |
+| Joining another multiroom system | The player as a speaker of another Snapcast server, Music Assistant's included. |
+| Raspberry Pi 5 | The player tried and supported on a Raspberry Pi 5, and on the Pi 400 and Compute Module 4. |
 
 ### Could
 
@@ -73,6 +81,20 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | Voice control | Through Home Assistant's own voice, now that the player is in Home Assistant. |
 | CD playback and ripping | A USB CD drive played from, and ripped to the library. |
 | Library on NVMe or SATA | Faster, larger storage for the library. Drives in a USB enclosure work today as USB drives; a direct NVMe connection needs a Raspberry Pi 5. |
+| The player's sound on other speakers | Any source sent on from the player to Bluetooth headphones or speakers (not bit-perfect), or to AirPlay, Chromecast and Sonos speakers. |
+| A fuller equaliser | Bands with free frequency, width and gain; shelves; each channel set on its own; headphone profiles (AutoEQ); crossfeed for headphones; loudness that follows the volume. |
+| Random mixes by genre | Lyrion's Random Mix with its choice of genres. |
+| The amplifier by infrared | An infrared sender on GPIO for amplifiers with neither HDMI-CEC nor a trigger input. |
+| Fuller credits and booklets | Performers, producers and engineers from MusicBrainz; the album's booklet or liner notes. |
+| An input that starts itself | The player switching to its input when a signal arrives there. |
+| What a tap does | A choice of whether a tap in the library plays now or adds to the queue. |
+| Sendspin | The player as a speaker through Music Assistant's newer protocol, once it settles. |
+| Small status displays | A small OLED or LCD on GPIO showing what plays, and DAC boards with a screen of their own, as a plugin. |
+| FM and DAB+ radio | Stations from a USB tuner and an aerial, as a plugin. |
+| Other computers | PCs, other boards and Docker. Worth a look, but whether it can work for a player built around the Raspberry Pi is very uncertain. |
+| The DAC's own filter and polarity | The DAC's own filter and polarity options, chosen in Settings; the sound stays bit-perfect to the DAC. |
+| Self-hosted music servers | Jellyfin and Subsonic servers as plugins, as Plex is through Plexamp. |
+| A UPnP/DLNA renderer | The player as a renderer for the apps that send to one, without MPD. |
 
 ## Done
 
