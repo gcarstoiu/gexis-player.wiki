@@ -9,13 +9,13 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 3 December 2026.*
+*Last updated: 5 December 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 38 — Spotify's own receiver | `ph-soloist` | Spotify has started refusing some accounts on independent Spotify Connect receivers, the one Gexis uses among them; this comes from Spotify and Gexis cannot change it. Spotify's own receiver, Soloist, as a plugin from the catalogue: while it is on, it stands in for the player's own Spotify receiver, and its sound reaches the DAC unchanged. | On Testing (1.19.1) |
+| 38 — Spotify's own receiver | `ph-soloist` | Spotify has started refusing some accounts on independent Spotify Connect receivers, the one Gexis uses among them; this comes from Spotify and Gexis cannot change it. Spotify's own receiver, Soloist, as a plugin from the catalogue: while it is on, it stands in for the player's own Spotify receiver, and its sound reaches the DAC unchanged. | On Stable (1.19.1) |
 | 37 — Room measurement reworked | `ph-room-measurement` | Room correction's measurement improved: a short check of the speakers' wiring, distance and level before measuring; five microphone positions around the seat instead of three; each speaker's timing kept, so the player works out the two speakers together itself. | In progress |
 
 ## Next
