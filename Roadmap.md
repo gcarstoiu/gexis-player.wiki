@@ -16,25 +16,27 @@ changes, the phases not yet started are numbered again.
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
-| 38 — Spotify's own receiver | `ph-soloist` | Spotify has started refusing some accounts on independent Spotify Connect receivers, the one Gexis uses among them; this comes from Spotify and Gexis cannot change it. Spotify's own receiver, Soloist, as a plugin from the catalogue: while it is on, it stands in for the player's own Spotify receiver, and its sound reaches the DAC unchanged. | On Stable (1.19.1) |
+| 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. | Prepared |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. |
 | 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
+| 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
 
 ## Later
 
-In the order they are planned.
-
-| Phase | ID | What it will cover |
-|---|---|---|
-| 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
+Nothing planned after these yet; an idea below becomes a phase when it is chosen.
 
 ## Recently closed
 
+- **38 — Spotify's own receiver** (`ph-soloist`), closed on 7 December
+  2026: Spotify has started refusing some accounts on independent Spotify
+  Connect receivers, the one Gexis uses among them; this comes from Spotify
+  and Gexis cannot change it. Spotify's own receiver, Soloist, is a plugin
+  from the catalogue: while it is on, it stands in for the player's own
+  Spotify receiver, and its sound reaches the DAC unchanged.
 - **37 — Room measurement reworked** (`ph-room-measurement`), closed on
   7 December 2026 with 1.20.0 on Stable: a check of the speakers' wiring,
   distance and level before measuring, five microphone positions around the
