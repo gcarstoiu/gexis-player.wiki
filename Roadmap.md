@@ -9,19 +9,19 @@ channel first, then Stable.
 Each phase has a number and an ID that never changes; the order of the
 phases under *Later* can still change.
 
-*Last updated: 5 December 2026.*
+*Last updated: 7 December 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 38 — Spotify's own receiver | `ph-soloist` | Spotify has started refusing some accounts on independent Spotify Connect receivers, the one Gexis uses among them; this comes from Spotify and Gexis cannot change it. Spotify's own receiver, Soloist, as a plugin from the catalogue: while it is on, it stands in for the player's own Spotify receiver, and its sound reaches the DAC unchanged. | On Stable (1.19.1) |
-| 37 — Room measurement reworked | `ph-room-measurement` | Room correction's measurement improved: a short check of the speakers' wiring, distance and level before measuring; five microphone positions around the seat instead of three; each speaker's timing kept, so the player works out the two speakers together itself. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
+| 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. |
 | 33 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 
 ## Later
@@ -34,6 +34,12 @@ In the order they are planned.
 
 ## Recently closed
 
+- **37 — Room measurement reworked** (`ph-room-measurement`), closed on
+  7 December 2026 with 1.20.0 on Stable: a check of the speakers' wiring,
+  distance and level before measuring, five microphone positions around the
+  seat, a check afterwards that takes out what does not help, and every
+  measurement kept to go back to. Its two measurements through real
+  amplifiers became Phase 39.
 - **32 — The library answers for itself** (`ph-library`), closed on
   21 November 2026 with 1.18.1 on Stable: artist and album information,
   covers and lyrics from the Plex server's own metadata first, internet
