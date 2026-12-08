@@ -10,19 +10,19 @@ Phases are numbered in the order they come, so a later phase always has a
 higher number; each also has an ID that never changes. When the order
 changes, the phases not yet started are numbered again.
 
-*Last updated: 7 December 2026.*
+*Last updated: 8 December 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. | Prepared |
+| 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. | In progress |
 
 ## Next
 
 | Phase | ID | What it will cover |
 |---|---|---|
-| 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. |
 | 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
 
 ## Later
