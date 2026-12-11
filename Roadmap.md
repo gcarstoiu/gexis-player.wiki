@@ -10,20 +10,19 @@ Phases are numbered in the order they come, so a later phase always has a
 higher number; each also has an ID that never changes. When the order
 changes, the phases not yet started are numbered again.
 
-*Last updated: 8 December 2026.*
+*Last updated: 11 December 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. | Prepared |
-| 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. | In progress |
+| 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. | On Testing in 1.21.0 |
+| 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes, with its own audio tap, in place of the engines it ran, whose sources are archived; the skin packs take every skin of Glass's collection. | On Testing in 1.22.0 |
 
 ## Next
 
-| Phase | ID | What it will cover |
-|---|---|---|
-| 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes that measured cheaper on every skin, in place of the engines it runs today, whose sources are now archived. An investigation first: what keeping an engine of our own would mean. |
+Nothing planned after the phases above yet; an idea below becomes a phase when it is chosen.
 
 ## Later
 
@@ -76,7 +75,6 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | The amplifier on and off with the music | An AV receiver or TV switched on over HDMI-CEC when music starts and to standby after a while of silence; a 12 V trigger or relay on GPIO for other amplifiers. Both as plugins. |
 | Credits for each track | The composer, conductor and orchestra or band of each track, from the music files' own tags. |
 | An input as a source | A turntable, CD player or TV played through the player, from a sound card or USB interface with an analogue or digital input, and sent to a group. |
-| Play next | *Play next* beside *Play* and *Add to queue* in the library's own views, as Lyrion's own menus already offer it. |
 | Joining another multiroom system | The player as a speaker of another Snapcast server, Music Assistant's included. |
 | Raspberry Pi 5 | The player tried and supported on a Raspberry Pi 5, and on the Pi 400 and Compute Module 4. |
 
