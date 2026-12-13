@@ -10,7 +10,7 @@ Phases are numbered in the order they come, so a later phase always has a
 higher number; each also has an ID that never changes. When the order
 changes, the phases not yet started are numbered again.
 
-*Last updated: 11 December 2026.*
+*Last updated: 13 December 2026.*
 
 ## Now
 
@@ -19,6 +19,7 @@ changes, the phases not yet started are numbered again.
 | 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. | Prepared |
 | 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. | On Testing in 1.21.0 |
 | 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes, with its own audio tap, in place of the engines it ran, whose sources are archived; the skin packs take every skin of Glass's collection. | On Testing in 1.22.0 |
+| 42 — Balance and a fuller equaliser | `ph-eq-balance` | Left-right balance between the speakers, and a fuller equaliser: bands with free frequency, width and gain, shelves among them; each channel set on its own; headphone profiles (AutoEQ); crossfeed for headphones; loudness that follows the volume. | In progress |
 
 ## Next
 
@@ -71,7 +72,6 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | Dolby Atmos to a receiver or sound bar | Atmos music sent unchanged over HDMI to an AV receiver or sound bar that decodes it, directly or through the TV. |
 | Room correction's level checked with a sound level meter | The level a room measurement reads at the seat, checked against a calibrated sound level meter. Until then, the levels it shows in dB are approximate. |
 | Album shuffle and music that keeps going | For Lyrion: the shuffle button also shuffles whole albums, each played in order; and a switch that lets Lyrion carry on with similar music when the queue ends. |
-| Balance | Left-right balance between the speakers. |
 | The amplifier on and off with the music | An AV receiver or TV switched on over HDMI-CEC when music starts and to standby after a while of silence; a 12 V trigger or relay on GPIO for other amplifiers. Both as plugins. |
 | Credits for each track | The composer, conductor and orchestra or band of each track, from the music files' own tags. |
 | An input as a source | A turntable, CD player or TV played through the player, from a sound card or USB interface with an analogue or digital input, and sent to a group. |
@@ -89,7 +89,6 @@ None at the moment: the last ones became Phases 22, 23 and 24.
 | CD playback and ripping | A USB CD drive played from, and ripped to the library. |
 | Library on NVMe or SATA | Faster, larger storage for the library. Drives in a USB enclosure work today as USB drives; a direct NVMe connection needs a Raspberry Pi 5. |
 | The player's sound on other speakers | Any source sent on from the player to Bluetooth headphones or speakers (not bit-perfect), or to AirPlay, Chromecast and Sonos speakers. |
-| A fuller equaliser | Bands with free frequency, width and gain; shelves; each channel set on its own; headphone profiles (AutoEQ); crossfeed for headphones; loudness that follows the volume. |
 | Random mixes by genre | Lyrion's Random Mix with its choice of genres. |
 | The amplifier by infrared | An infrared sender on GPIO for amplifiers with neither HDMI-CEC nor a trigger input. |
 | Fuller credits and booklets | Performers, producers and engineers from MusicBrainz; the album's booklet or liner notes. |
