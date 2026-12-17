@@ -17,8 +17,6 @@ changes, the phases not yet started are numbered again.
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. | Prepared |
-| 40 — Lyrion's own menus: the look | `ph-lyrion-menus` | A design pass over Lyrion's own menus behind Extended navigation, My Apps and plugin menus included, and whether they stay an option. | On Testing in 1.21.0 |
-| 41 — Glass in place of the visualiser's engines | `ph-glass` | The visualiser drawn by [Glass](https://github.com/foonerd/glass), a Rust engine for PeppyMeter themes, with its own audio tap, in place of the engines it ran, whose sources are archived; the skin packs take every skin of Glass's collection. | On Testing in 1.22.0 |
 | 42 — Balance and a fuller equaliser | `ph-eq-balance` | Left-right balance between the speakers, and a fuller equaliser: bands with free frequency, width and gain, shelves among them; each channel set on its own; headphone profiles (AutoEQ); crossfeed for headphones; loudness that follows the volume. | In progress |
 
 ## Next
@@ -31,6 +29,15 @@ Nothing planned after these yet; an idea below becomes a phase when it is chosen
 
 ## Recently closed
 
+- **41 — Glass in place of the visualiser's engines** (`ph-glass`), closed
+  on 17 December 2026 with 1.22.1 on Stable: the visualiser drawn by Glass,
+  with its own audio tap and every skin of Glass's collection, at under a
+  third of the old engines' processor time and under a quarter of their
+  memory.
+- **40 — Lyrion's own menus: the look** (`ph-lyrion-menus`), closed on
+  17 December 2026 with 1.22.1 on Stable: Lyrion's own menus behind
+  Extended navigation drawn in the player's own design, with the library's
+  row actions.
 - **38 — Spotify's own receiver** (`ph-soloist`), closed on 7 December
   2026: Spotify has started refusing some accounts on independent Spotify
   Connect receivers, the one Gexis uses among them; this comes from Spotify
