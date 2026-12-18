@@ -10,14 +10,14 @@ Phases are numbered in the order they come, so a later phase always has a
 higher number; each also has an ID that never changes. When the order
 changes, the phases not yet started are numbered again.
 
-*Last updated: 13 December 2026.*
+*Last updated: 18 December 2026.*
 
 ## Now
 
 | Phase | ID | What it covers | Where it stands |
 |---|---|---|---|
 | 39 — The equaliser and multiroom through the amplifiers | `ph-amp-measure` | The equaliser and multiroom measured through real amplifiers in two rooms: the players staying together, changes of rate, clicks, clipping and DSD with the equaliser on, an hour of radio over Wi-Fi without a dropout, and what it all costs a Raspberry Pi 4. Anything the measurements find is fixed. | Prepared |
-| 42 — Balance and a fuller equaliser | `ph-eq-balance` | Left-right balance between the speakers, and a fuller equaliser: bands with free frequency, width and gain, shelves among them; each channel set on its own; headphone profiles (AutoEQ); crossfeed for headphones; loudness that follows the volume. | In progress |
+| 42 — Balance and a fuller equaliser | `ph-eq-balance` | Left-right balance between the speakers, and a fuller equaliser: bands with free frequency, width and gain, shelves among them; each channel set on its own; headphone profiles (AutoEQ); crossfeed for headphones; loudness that follows the volume. | On Testing in 1.23.0 |
 
 ## Next
 
